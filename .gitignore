@@ -1,0 +1,274 @@
+# Arquivos e Pastas Compiladas
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+
+# Visual Studio
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln.iml
+*.vcxproj.user
+.vsconfig
+
+# ReSharper
+.resharper
+.resharper/**
+_ReSharper*/
+*.resharper
+*.resharper.user
+
+# Rider
+.idea/
+.rider/
+.idea_modules/
+*.sln.iml
+
+# JetBrains
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Configurações do usuário
+*.user
+*.userprefs
+*.pidb
+*.gpState
+
+# Pastas de Build
+[Bb]in/
+[Oo]bj/
+[Dd]ebug*/
+[Rr]elease*/
+[Xx]64/
+[Xx]86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# Arquivos NuGet
+.nuget/
+packages/
+!packages/repositories.config
+*.nuget.props
+*.nuget.targets
+*.nupkg
+*.snupkg
+NugetPackages/
+
+# Microsoft Azure
+azure/
+.Azure/
+
+# Certificados de Desenvolvimento
+devCert.pfx
+
+# Pastas de Publicação
+publish/
+PublishProfiles/
+Properties/PublishProfiles/
+
+# Resultados de Testes
+TestResults/
+*.trx
+*.coverage
+.coverage
+*.coveragexml
+coverage/
+**/coverage/**
+
+# Arquivos de Profiling e Diagnóstico
+*.prof
+*.vsp
+*.vspx
+*.psess
+*.prf
+*.DotCover
+*.Dotcover
+
+# Logs
+logs/
+*.log
+*.log.*
+npm-debug.log
+yarn-error.log
+
+# Arquivos de Configuração Local
+appsettings.local.json
+appsettings.Development.json
+appsettings.Production.json
+web.config.user
+.env
+.env.local
+.env.*.local
+
+# Banco de Dados
+*.mdf
+*.ldf
+*.ndf
+*.db
+*.sqlite
+*.sqlite3
+
+# Certificados e Chaves Privadas
+*.pfx
+*.cer
+*.crt
+*.pem
+*.key
+*.p12
+
+# Arquivos Temporários
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.~*
+
+# IDEs e Editores
+.sublime-workspace
+.sublime-project
+.vbs
+.jshintrc
+.eslintcache
+
+# Diretórios de Dependências
+node_modules/
+dist/
+build/
+
+# Arquivos Gerados
+.codegen/
+.generated/
+Generated.cs
+*.generated.cs
+
+# VS Code
+.vscode/settings.json
+.vscode/tasks.json
+.vscode/launch.json
+.vscode/extensions.json
+.vscode/*.code-snippets
+
+# Local History for Visual Studio Code
+.history/
+.vscode-profile
+
+# Executáveis
+*.exe
+*.dll
+*.so
+*.dylib
+*.msi
+
+# Arquivos de Backup
+*.backup
+*.bkp
+*.old
+*.orig
+
+# Pastas de Cache
+.cache/
+Caches/
+
+# Git
+.git/
+.gitmodules
+
+# Sistema de Arquivos Específico do OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Pasta de Testes Cobertos
+.OpenCover/
+OpenCover/
+
+# Arquivos de Documentação Gerados
+docs/_build/
+docs/.buildinfo
+
+# Pasta dist
+dist/
+
+# node_modules
+node_modules/
+
+# Bower components
+bower_components/
+
+# Pasta jspm_packages
+jspm_packages/
+
+# Pasta typings
+typings/
+
+# Pasta Web Deploy
+_[Ww]eb[Pp]ublish*
+
+# Arquivos de Backup do User
+*.aps
+*.ncb
+*.opt
+*.opensdf
+*.sdf
+*.suo
+*.vcproj
+.NET20/.vs/
+.NET20/Debug/
+.NET20/Release/
+
+# Arquivos de Configuração de Build
+*.cmake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Arquivos de Versão
+Version.cs
+AssemblyVersion.cs
+
+# Compilação Debug
+*.ilk
+
+# Visual Studio Profiler
+*.psess
+*.vsp
+*.vspx
+*.sap
+
+# Pasta de ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# macOS
+.AppleDouble
+.LSOverride
+._*
+.apdisk
+
+# Linux
+.directory
+
+# Pastas específicas do projeto
+LocalDb/
+temp/
+tmp/
